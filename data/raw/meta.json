@@ -1,59 +1,59 @@
 {
   "db_fpecr_latest.csv": {
-    "fetchedAt": "2026-12-03T11:43:40.138Z"
+    "fetchedAt": "2026-12-04T18:07:35.005Z"
   },
   "db_playerids.csv": {
-    "fetchedAt": "2026-12-03T11:43:39.692Z"
+    "fetchedAt": "2026-12-04T18:07:35.040Z"
   },
   "espn-kona.json": {
-    "fetchedAt": "2026-12-03T11:43:40.319Z"
+    "fetchedAt": "2026-12-04T18:07:35.629Z"
   },
   "ffc-standard.json": {
-    "fetchedAt": "2026-12-03T11:44:16.879Z"
+    "fetchedAt": "2026-12-04T18:08:13.493Z"
   },
   "ffc-half-ppr.json": {
-    "fetchedAt": "2026-12-03T11:44:17.012Z"
+    "fetchedAt": "2026-12-04T18:08:13.660Z"
   },
   "ffc-ppr.json": {
-    "fetchedAt": "2026-12-03T11:44:17.165Z"
+    "fetchedAt": "2026-12-04T18:08:13.839Z"
   },
   "ffc-2qb.json": {
-    "fetchedAt": "2026-12-03T11:44:17.271Z"
+    "fetchedAt": "2026-12-04T18:08:14.381Z"
   },
   "sleeper-players-slim.json": {
-    "fetchedAt": "2026-12-03T11:43:39.467Z"
+    "fetchedAt": "2026-12-04T18:07:34.990Z"
   },
   "sleeper-projections.json": {
-    "fetchedAt": "2026-12-03T11:43:40.132Z"
+    "fetchedAt": "2026-12-04T18:07:34.743Z"
   },
   "rss-cbs.xml": {
-    "fetchedAt": "2026-12-03T11:43:39.542Z"
+    "fetchedAt": "2026-12-04T18:07:34.817Z"
   },
   "rss-espn.xml": {
     "fetchedAt": "2026-11-15T16:26:30.889Z"
   },
   "espn-injuries.json": {
-    "fetchedAt": "2026-12-03T11:43:39.533Z"
+    "fetchedAt": "2026-12-04T18:07:34.805Z"
   },
   "rss-athletic.xml": {
-    "fetchedAt": "2026-12-03T11:43:40.324Z"
+    "fetchedAt": "2026-12-04T18:07:35.097Z"
   },
   "rss-pft.xml": {
-    "fetchedAt": "2026-12-03T11:43:39.794Z"
+    "fetchedAt": "2026-12-04T18:07:35.639Z"
   },
   "rss-yahoo.xml": {
-    "fetchedAt": "2026-12-03T11:43:40.152Z"
+    "fetchedAt": "2026-12-04T18:07:35.636Z"
   },
   "rss-rotowire.xml": {
-    "fetchedAt": "2026-12-03T11:43:39.576Z"
+    "fetchedAt": "2026-12-04T18:07:34.862Z"
   },
   "rss-gnews-injuries.xml": {
-    "fetchedAt": "2026-12-03T11:43:40.113Z"
+    "fetchedAt": "2026-12-04T18:07:35.221Z"
   },
   "rss-gnews-moves.xml": {
-    "fetchedAt": "2026-12-03T11:43:40.106Z"
+    "fetchedAt": "2026-12-04T18:07:35.290Z"
   },
   "rss-gnews-fantasy.xml": {
-    "fetchedAt": "2026-12-03T11:43:40.111Z"
+    "fetchedAt": "2026-12-04T18:07:35.642Z"
   }
 }
